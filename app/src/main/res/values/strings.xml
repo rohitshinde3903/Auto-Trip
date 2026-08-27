@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Skipper</string>
+    <string name="accessibility_service_label">Skipper Screen Automation</string>
+    <string name="accessibility_service_description">Enables Skipper to detect Watch Ads and Close buttons on screen and assist in automating repetitive taps.</string>
+</resources>

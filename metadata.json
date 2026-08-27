@@ -1,0 +1,6 @@
+{
+  "name": "Skipper",
+  "description": "Smart overlay automation assistant for detecting and handling Watch Ads and Close buttons across apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
